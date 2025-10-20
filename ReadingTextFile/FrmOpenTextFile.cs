@@ -33,15 +33,28 @@ namespace ReadingTextFile
 
             string path = openFileDialog1.FileName;
 
-            using (StreamReader streamReader = File.OpenText(path))
+            if (openFileDialog1.ShowDialog() == DialogResult.OK)
             {
-                string _getText = "";
-                while ((_getText = streamReader.ReadLine()) != null)
+
+                lvShowText.Items.Clear();
+
+                using (StreamReader reader = File.OpenText(path))
                 {
-                    Console.WriteLine(_getText);
-                    lvShowText.Items.Add(_getText);
+                    string line;
+                    while ((line = reader.ReadLine()) != null)
+                    {
+                        lvShowText.Items.Add(line);
+                        lvShowText.Items.Add(line);
+                    }
                 }
             }
+        }
+
+        private void llblOpenStudentRecord_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
+        {
+            FrmStudentRecord frm1 = new FrmStudentRecord();
+            frm1.ShowDialog();
+           
         }
     }
 }

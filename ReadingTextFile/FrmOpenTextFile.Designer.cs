@@ -31,10 +31,12 @@
             this.btnOpen = new System.Windows.Forms.Button();
             this.lvShowText = new System.Windows.Forms.ListView();
             this.openFileDialog1 = new System.Windows.Forms.OpenFileDialog();
+            this.llblOpenStudentRecord = new System.Windows.Forms.LinkLabel();
             this.SuspendLayout();
             // 
             // btnOpen
             // 
+            this.btnOpen.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnOpen.Location = new System.Drawing.Point(158, 238);
             this.btnOpen.Name = "btnOpen";
             this.btnOpen.Size = new System.Drawing.Size(75, 40);
@@ -56,17 +58,30 @@
             // 
             this.openFileDialog1.FileName = "openFileDialog1";
             // 
+            // llblOpenStudentRecord
+            // 
+            this.llblOpenStudentRecord.AutoSize = true;
+            this.llblOpenStudentRecord.Location = new System.Drawing.Point(157, 284);
+            this.llblOpenStudentRecord.Name = "llblOpenStudentRecord";
+            this.llblOpenStudentRecord.Size = new System.Drawing.Size(76, 13);
+            this.llblOpenStudentRecord.TabIndex = 2;
+            this.llblOpenStudentRecord.TabStop = true;
+            this.llblOpenStudentRecord.Text = "Open Records";
+            this.llblOpenStudentRecord.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.llblOpenStudentRecord_LinkClicked);
+            // 
             // FrmOpenTextFile
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.LightCoral;
             this.ClientSize = new System.Drawing.Size(403, 306);
+            this.Controls.Add(this.llblOpenStudentRecord);
             this.Controls.Add(this.lvShowText);
             this.Controls.Add(this.btnOpen);
             this.Name = "FrmOpenTextFile";
             this.Text = "FrmOpenTextFile";
             this.ResumeLayout(false);
+            this.PerformLayout();
 
         }
 
@@ -75,6 +90,7 @@
         private System.Windows.Forms.Button btnOpen;
         private System.Windows.Forms.ListView lvShowText;
         private System.Windows.Forms.OpenFileDialog openFileDialog1;
+        private System.Windows.Forms.LinkLabel llblOpenStudentRecord;
     }
 }
 

@@ -49,9 +49,14 @@ namespace ReadingTextFile
 
         private void btnOpenRecord_Click(object sender, EventArgs e)
         {
-            FrmStudentRecord frm = new FrmStudentRecord();
-            frm.ShowDialog();
+            FrmStudentRecord frm1 = new FrmStudentRecord();
+            frm1.ShowDialog();
             this.Hide();
+        }
+
+        private void FrmRegistration_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }

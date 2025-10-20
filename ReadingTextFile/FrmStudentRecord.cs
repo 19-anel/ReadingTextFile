@@ -55,9 +55,7 @@ namespace ReadingTextFile
 
         private void FrmStudentRecord_Load(object sender, EventArgs e)
         {
-            FrmRegistration frm = new FrmRegistration();
-            frm.ShowDialog();
-            this.Hide();
+            
         }
     }
 }
